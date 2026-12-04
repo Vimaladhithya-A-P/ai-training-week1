@@ -3,4 +3,6 @@
 
 Welcome to AI Training Week 1.
 
-This repository contains Python training exercises.
+## Git and GitHub Training
+
+This repository contains Python training exercises and Git workflow exercises.
