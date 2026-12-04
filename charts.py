@@ -1,3 +1,16 @@
+"""
+Task - 2
+Git and GitHub Workflow
+Requirements
+• Create a GitHub repository ai-training-week1 and clone it
+• Add a .gitignore (.env, __pycache__/, .venv/, *.log) and commit it
+• Create the branch feature/add-charts, add your chart script and commit with a clear
+message
+• Push the branch, open a Pull Request and merge it into main
+• Create a deliberate merge conflict in README.md using two branches, resolve it and merge
+• Run git log --oneline --graph and screenshot it
+"""
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
